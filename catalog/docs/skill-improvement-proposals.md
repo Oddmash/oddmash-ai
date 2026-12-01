@@ -1,6 +1,6 @@
 # Skill improvement proposals
 
-Shared guidance improves through a separate maintainer-reviewed backlog in this repository. Reviewers and specialists can identify recurring quality gaps in product reviews. An individual defect belongs to the product issue or PR; repeated evidence of inadequate reusable guidance belongs here.
+Shared guidance improves through a separate maintainer-reviewed backlog in Oddmash AI, the canonical catalog repository. Reviewers and specialists can identify recurring quality gaps in product reviews. An individual defect belongs to the product issue or PR; repeated evidence of inadequate reusable guidance belongs here.
 
 ## When to propose
 
@@ -10,7 +10,7 @@ Shared guidance improves through a separate maintainer-reviewed backlog in this 
 
 ## Submission and deduplication
 
-A maintainer can preview and then explicitly publish a candidate using the helper in [Oddmash Agents](https://github.com/Oddmash/oddmash-agents/blob/main/docs/skill-integration.md#recurring-quality-feedback). It creates an issue with one stable category and owning skill marker, or appends only new references to an existing open issue. Search the existing backlog for semantically overlapping proposals before publication; the marker deduplicates the exact category, not different phrasing or unrelated issue classes. Resolve overlapping proposals and label or link them as appropriate. Serialize publication per category, and inspect existing issues after any uncertain request outcome. Closed proposals require a fresh maintainer decision before reopening or creating a replacement.
+A maintainer can preview and then explicitly publish a candidate using the helper in [Oddmash AI](https://github.com/Oddmash/oddmash-ai/blob/main/docs/skill-integration.md#recurring-quality-feedback). It creates an issue with one stable category and owning skill marker, or appends only new references to an existing open issue. Search the existing backlog for semantically overlapping proposals before publication; the marker deduplicates the exact category, not different phrasing or unrelated issue classes. Resolve overlapping proposals and label or link them as appropriate. Serialize publication per category, and inspect existing issues after any uncertain request outcome. Closed proposals require a fresh maintainer decision before reopening or creating a replacement.
 
 The helper deliberately uses a maintainer's existing GitHub session, not a deployed agent token. No additional installation access, automatic skill modification, deployment, merge or approval follows from a proposal. Do not permit model-generated free-form issue bodies or automatic transfer of private review data.
 

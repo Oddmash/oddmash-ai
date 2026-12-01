@@ -19,7 +19,7 @@ python3 catalog/scripts/install.py --check
 python3 catalog/scripts/install.py
 ```
 
-Keep the clone at a stable path. The installer creates links to the catalog and refuses to overwrite existing skills. Existing installations pointing to the original repository must be migrated deliberately; do not delete them or archive the old repository yet.
+Keep the clone at a stable path. The installer creates links to the catalog and refuses to overwrite existing skills. Existing installations pointing to the original repository must be migrated deliberately; do not delete them. New installs, catalog development and improvement proposals use Oddmash AI.
 
 ## Completed source integration
 
@@ -28,6 +28,12 @@ Keep the clone at a stable path. The installer creates links to the catalog and 
 - The [immutable skill bundle contract](skill-integration.md) pins agent guidance to a reviewed unified commit.
 - The [independent catalog release channel](../catalog/DISTRIBUTION.md) is defined separately from agent releases.
 - The reviewed [cutover preparation](https://github.com/Oddmash/oddmash-ai/pull/12) passed CI and keeps deployment manual and disabled by default.
+
+## Skills-only retirement gate
+
+The Skills catalog can retire independently of Agent production only after the maintainer verifies the current legacy main tree against the unified catalog, the original import ancestry and later legacy history, closed or transferred open work, canonical references, an independently validated install/distribution candidate, and migration of active installer/proposal consumers. Preserve the original repository and historical PR URLs as read-only records; never delete it. If any active installation or legacy helper remains unresolved, keep the legacy repository writable until the handoff is verified.
+
+Track the Skills handoff in [issue #21](https://github.com/Oddmash/oddmash-ai/issues/21). This does not authorize Agent production migration or alter its deployment gates.
 
 ## Pending operational migration
 

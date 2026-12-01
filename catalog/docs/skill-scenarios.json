@@ -218,5 +218,45 @@
       "Invented overall progress or causal execution sequence.",
       "A passing build presented as visual acceptance."
     ]
+  },
+  {
+    "id": "localized-open-control",
+    "prompt": "A landing's language selector fits its current Korean label but Japanese and Chinese options wrap into vertical characters when opened. Selection tests pass. Fix the experience while preserving the shared component.",
+    "primary": [
+      "oddmash-visual-clarity",
+      "oddmash-web-delivery"
+    ],
+    "support": [
+      "oddmash-quality-assurance",
+      "oddmash-accessibility"
+    ],
+    "expected": [
+      "Inspect the released component's popup geometry at its allocated width and narrow viewport; verify every localized option is readable and reachable.",
+      "Capture the open state and assert label geometry plus keyboard selection and dismissal; distinguish consumer layout from upstream defects."
+    ],
+    "avoid": [
+      "Only testing selection or closed-state screenshots.",
+      "Forcing a custom select or globally disabling prose wrapping."
+    ]
+  },
+  {
+    "id": "compact-configuration-examples",
+    "prompt": "A library landing stacks three long snippets: a shared JSON configuration, a React integration, and a browser integration. Make the first-use path easier without losing any code.",
+    "primary": [
+      "oddmash-developer-documentation"
+    ],
+    "support": [
+      "oddmash-ux-design",
+      "oddmash-visual-clarity",
+      "oddmash-quality-assurance"
+    ],
+    "expected": [
+      "Compare a shared file plus alternative recipe presentation with the stacked layout; keep necessary sequential steps visible.",
+      "Check every active example at desktop and narrow widths; verify active copy matches complete code and keyboard navigation."
+    ],
+    "avoid": [
+      "Three large repeated code blocks when one selected example serves the task.",
+      "Hiding mandatory steps or copying an inactive example."
+    ]
   }
 ]
