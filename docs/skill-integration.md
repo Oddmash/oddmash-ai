@@ -39,7 +39,7 @@ Skills never grant invocation, repository access, posting, merging, or deploymen
 
 ## Recurring quality feedback
 
-Use the catalog's [skill improvement proposal workflow](https://github.com/Oddmash/oddmash-skills/blob/main/docs/skill-improvement-proposals.md) for recurring confirmed non-security feedback across separate product PRs. This is a maintainer-reviewed improvement queue, not a change to review, advisory or deployment behavior. Agent comments can supply evidence, but they do not authorize publication or mutate guidance.
+Use the catalog's [skill improvement proposal workflow](../catalog/docs/skill-improvement-proposals.md) for recurring confirmed non-security feedback across separate product PRs. This is a maintainer-reviewed improvement queue, not a change to review, advisory or deployment behavior. Agent comments can supply evidence, but they do not authorize publication or mutate guidance.
 
 Run the proposal helper from this repository using the maintainer's existing authenticated GitHub CLI session. Categorize two to eight distinct public merged PRs, read their review discussions, confirm the same actionable quality problem and inspect the currently owning skill for a genuine shared gap. For example, use the following format with real, verified PR numbers:
 
