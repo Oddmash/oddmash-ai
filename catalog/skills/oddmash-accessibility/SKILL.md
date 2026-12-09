@@ -14,6 +14,13 @@ Verify the actual interface, not just markup. Prefer semantic HTML to custom ARI
 - Honor reduced motion through existing platform preferences where practical; do not introduce a separate preferences UI by default. Automatically started movement lasting over five seconds alongside other content needs a pause, stop or hide mechanism unless essential. Automatically updating content has no five-second exception. Repetition itself is not prohibited.
 - Test keyboard, browser/device behavior and relevant assistive technologies where available. Automated tests supplement manual checks. Cite actual criteria and evidence; do not claim conformance from a scan alone.
 
+## Rendered hit targets
+
+- Before changing navigation or an interaction model, record what was observed and what is still a hypothesis. Compare the real control on its own or in its guide with the gallery or demo wrapper. Separate product semantics (the action, state, and focus) from rendered feedback and wrapper-only behavior. Fix the layer that reproduces the problem.
+- Drive real browser pointer and touch input at the visible indicator, its intended label or action region, and just outside that region. Check which action fires and how many times, where focus goes, and whether the cursor and visible pointer cues describe the same actionable area. Check a keyboard equivalent, visible keyboard focus, and disabled behavior where applicable. Use the component's intended label and disabled semantics rather than assuming every nearby element must activate or every disabled control must be unreachable by focus.
+- A labeled toggle passes when its indicator and associated label each toggle once, adjacent layout space does not toggle, and keyboard focus and activation remain visible and usable. It fails if the label toggles but gives misleading pointer feedback, a wrapper absorbs the first click, or adjacent blank space unexpectedly toggles. A role assertion, rectangular bounds, or a synthetic DOM click alone cannot distinguish these cases.
+- Record the exact surface, browser, viewport, input mode, positions, and observed result. Identify emulated touch as emulated. Distinguish browser observation, automated CI checks, and the deployed revision actually inspected; one does not establish the others. For changing visual states, also use [control microinteractions](../oddmash-motion-microinteraction/SKILL.md).
+
 ## Proportionate support
 
 - Prioritize applicable accessible keyboard interaction, focus, contrast, reflow, semantic names, and recovery in the primary user journey. Use native browser and operating-system capabilities instead of adding parallel custom settings. Do not trade away applicable accessibility requirements to simplify implementation.

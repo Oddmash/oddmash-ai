@@ -258,5 +258,44 @@
       "Three large repeated code blocks when one selected example serves the task.",
       "Hiding mandatory steps or copying an inactive example."
     ]
+  },
+  {
+    "id": "labeled-control-rendered-feedback",
+    "prompt": "A settings guide and its component gallery show the same labeled toggle. Role and click tests pass, but readers report an inconsistent cursor near the label and a checkmark that appears abruptly. Diagnose the difference and state what would prove the fix.",
+    "primary": [
+      "oddmash-accessibility",
+      "oddmash-motion-microinteraction"
+    ],
+    "support": [
+      "oddmash-quality-assurance"
+    ],
+    "expected": [
+      "Separate observations from hypotheses and compare the real guide control with the gallery wrapper before choosing the owner.",
+      "Exercise real pointer and touch on the indicator, label and inert space, recording exactly-once activation and mouse cursor and focus feedback; cover keyboard and disabled behavior.",
+      "Verify immediate semantics and rendered transition frames, reduced motion and relevant forced colors. Distinguish browser observations from CI and deployed checks."
+    ],
+    "avoid": [
+      "Treating a role assertion, bounding box, synthetic click or final screenshot as evidence of rendered feedback.",
+      "Changing navigation or delaying the checked state before identifying the failing layer."
+    ]
+  },
+  {
+    "id": "interactive-preview-autoplay-handoff",
+    "prompt": "A gallery card automatically shows a dropdown sequence. The dropdown works in its guide, but people say the gallery takes two clicks or resets while they choose an option. Investigate and show how to verify the next iteration.",
+    "primary": [
+      "oddmash-motion-microinteraction"
+    ],
+    "support": [
+      "oddmash-accessibility",
+      "oddmash-quality-assurance"
+    ],
+    "expected": [
+      "Compare the guide and gallery separately. Drive a first click, tap or keyboard action during playback and verify the actual control responds once without losing focus.",
+      "Leave the preview while focus remains or its portaled popup is open, then recheck resume after both are clear and verify explicit pause and reduced motion."
+    ],
+    "avoid": [
+      "Calling hover or a second successful attempt proof that the first action reached the control.",
+      "Resuming playback on pointer exit alone while focus or a preview-owned overlay remains active."
+    ]
   }
 ]
