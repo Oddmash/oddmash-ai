@@ -28,6 +28,7 @@ class InstallTests(unittest.TestCase):
             self.assertTrue(link.is_symlink())
             self.assertEqual((link / "SKILL.md").resolve(), manifest)
         self.assertFalse((self.target / "kowrap-landing").exists())
+        self.assertFalse((self.target / "oddmash-ui-docs-and-demos").exists())
 
     def test_developer_documentation_is_discoverable_as_shared_skill(self):
         documentation = ROOT / "skills/oddmash-developer-documentation/SKILL.md"
@@ -49,6 +50,10 @@ class InstallTests(unittest.TestCase):
         install(files, self.target)
         self.assertEqual({path.name for path in self.target.iterdir()}, {file.parent.name for file in files})
         self.assertTrue((self.target / "oddmash-ui-development" / "references" / "demo.md").is_file())
+        playbook = ROOT / "products/oddmash-ui/oddmash-ui-docs-and-demos/SKILL.md"
+        self.assertEqual((self.target / "oddmash-ui-docs-and-demos/SKILL.md").resolve(), playbook)
+        self.assertNotIn(playbook, self.shared)
+        self.assertNotIn(playbook, self.products["kowrap"])
 
     def test_catalogue_contains_only_supported_product_playbooks(self):
         self.assertEqual(set(self.products), {"kowrap", "oddmash-ui"})
