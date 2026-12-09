@@ -297,5 +297,45 @@
       "Calling hover or a second successful attempt proof that the first action reached the control.",
       "Resuming playback on pointer exit alone while focus or a preview-owned overlay remains active."
     ]
+  },
+  {
+    "id": "oddmash-ui-gallery-and-guide-alignment",
+    "prompt": "On Oddmash UI, Tooltip appears before any visible action, a contents item highlights without revealing anything, and a Switch looks different from its guide. Compare representative pages and recommend changes only to the gallery and guides.",
+    "primary": [
+      "oddmash-ui-docs-and-demos"
+    ],
+    "support": [
+      "oddmash-developer-documentation",
+      "oddmash-accessibility",
+      "oddmash-quality-assurance"
+    ],
+    "expected": [
+      "Inspect the rendered gallery and guides separately, identify the cause of each discrepancy, and keep package compatibility outside the requested change.",
+      "Give each example a single live control or legible passive state. Show the actual response to the first action, connect contents entries to real targets, and keep demo state consistent while switching views.",
+      "Separate a proposal from implementation and describe concrete pointer, keyboard, touch, reduced-motion and narrow-viewport acceptance."
+    ],
+    "avoid": [
+      "Installing a second inert copy over a real control, using a timer to teach hover, or adding fake anchors.",
+      "Changing package APIs or tokens, turning a category filter into tabs, or shipping changes during the audit."
+    ]
+  },
+  {
+    "id": "oddmash-ui-package-token-boundary",
+    "prompt": "Update a semantic token and the exported prop type for an Oddmash UI primitive. The gallery and code samples need to keep working, but the documentation layout is not changing.",
+    "primary": [
+      "oddmash-ui-development"
+    ],
+    "support": [
+      "oddmash-accessibility",
+      "oddmash-quality-assurance"
+    ],
+    "expected": [
+      "Update the token source and regenerated output, preserve public compatibility or identify the breaking change, and verify real consumers and examples.",
+      "Update matching snippets or reference text when the verified public contract requires it."
+    ],
+    "avoid": [
+      "Giving the docs and demos playbook ownership of package contracts or overriding generated files by hand.",
+      "Reworking the gallery, adding autoplay, or replacing a supported consumer interaction during a package fix."
+    ]
   }
 ]
